@@ -1,0 +1,21 @@
+*{box-sizing:border-box}body{margin:0;background:#f5f4fb;color:#272544;font-family:Arial,sans-serif}
+header{background:#2e2a58;color:white;padding:34px max(22px,calc((100% - 1080px)/2))}
+header h1{margin:0;font-size:clamp(26px,4vw,36px)}header p:last-child{color:#dedcf2}
+.eyebrow{color:#c8c3ff;letter-spacing:2px;font-size:11px;font-weight:bold}
+main{max-width:1080px;margin:28px auto;padding:0 22px;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.panel{background:white;padding:23px;border-radius:15px;border:1px solid #e8e6f0}h2{margin-top:0;font-size:20px}
+label{display:block;margin:15px 0;font-size:13px;font-weight:bold}input,textarea{display:block;width:100%;padding:11px 12px;margin-top:7px;border:1px solid #dcd9e9;border-radius:8px;font:inherit;font-size:14px}
+label small{color:#858298;font-weight:normal}button{width:100%;border:0;border-radius:9px;padding:13px;color:white;background:#6257ce;font-weight:bold;cursor:pointer}
+#message{min-height:20px;color:#554bb9;font-size:13px}.heading{display:flex;justify-content:space-between;align-items:center}.heading p{margin-top:-10px;color:#838097;font-size:13px}
+.tag{background:#eeedff;color:#5a50bf;border-radius:20px;padding:7px 10px;font-size:10px;font-weight:bold}
+.profile-card{background:linear-gradient(150deg,#fff,#f8f7ff);border:1px solid #e7e4f4;border-radius:15px;padding:24px;text-align:center;box-shadow:0 8px 22px #2e2a580d}
+.avatar{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;background:#6257ce;color:white;font-size:25px;font-weight:bold}
+.profile-card h2{margin:0 0 9px}.profile-card p{color:#68657d;line-height:1.5;font-size:14px;overflow-wrap:anywhere}
+.profile-card h3{font-size:13px;margin:19px 0 10px}.skills,.social-links{display:flex;flex-wrap:wrap;justify-content:center;gap:7px}
+.skill{background:#eeedff;color:#5148ad;border-radius:20px;padding:7px 10px;font-size:12px}
+.social-links{margin:17px 0}.social-links a{color:#5b50c0;font-size:12px;text-decoration:none;font-weight:bold}
+.profile-card small{display:block;color:#9693a6;margin-top:16px;font-size:10px}
+.saved{margin-top:24px;border-top:1px solid #eee;padding-top:18px}.saved h2{font-size:17px}
+.saved-item{background:#f7f6fc;border-radius:8px;padding:10px 12px;margin:7px 0;display:flex;justify-content:space-between;gap:10px;font-size:13px}
+.saved-item span{color:#817e96}footer{text-align:center;color:#88859a;font-size:12px;padding:10px 20px 28px}
+@media(max-width:760px){main{grid-template-columns:1fr}}

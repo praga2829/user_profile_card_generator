@@ -1,0 +1,36 @@
+[
+  {
+    "id": "36d7bd55-2f6e-4098-86d7-4621c9c2b8c0",
+    "name": "pragathi",
+    "bio": "full stack developer",
+    "skills": [
+      "html",
+      "css",
+      "javascript"
+    ],
+    "socialLinks": {
+      "github": "https://github.com/praga2829@gmail.com",
+      "linkedin": "https://linkedin.com/pragathi",
+      "website": "https://link/"
+    },
+    "initials": "P",
+    "createdAt": "2026-12-18T13:12:15.737Z"
+  },
+  {
+    "id": "230ded5d-d326-48c7-a691-abfdf9b404d6",
+    "name": "pragathi",
+    "bio": "full stack developer",
+    "skills": [
+      "html",
+      "css",
+      "javascript"
+    ],
+    "socialLinks": {
+      "github": "https://github.com/praga2829@gmail.com",
+      "linkedin": "https://linkedin.com/pragathi",
+      "website": "https://link/"
+    },
+    "initials": "P",
+    "createdAt": "2026-12-18T13:12:08.686Z"
+  }
+]
